@@ -1,0 +1,64 @@
+.app-container {
+  min-height: 100vh;
+  font-family: 'Poppins', sans-serif;
+}
+
+.app-header {
+  background: #7c3aed;
+  padding: 24px 32px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.app-header-top {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.app-title {
+  color: white;
+  font-size: 1.6rem;
+  font-weight: 700;
+}
+
+.app-subtitle {
+  color: rgba(255,255,255,0.7);
+  font-size: 0.85rem;
+  font-weight: 300;
+}
+
+.app-nav {
+  display: flex;
+  gap: 10px;
+}
+
+.nav-btn {
+  padding: 10px 22px;
+  background: rgba(255,255,255,0.15);
+  color: white;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  font-family: 'Poppins', sans-serif;
+  font-size: 0.9rem;
+  font-weight: 500;
+  transition: all 0.2s;
+}
+
+.nav-btn:hover {
+  background: rgba(255,255,255,0.25);
+}
+
+.nav-btn-activo {
+  background: white;
+  color: #7c3aed;
+  font-weight: 600;
+}
+
+.app-main {
+  padding: 32px;
+  max-width: 850px;
+  margin: 0 auto;
+}
